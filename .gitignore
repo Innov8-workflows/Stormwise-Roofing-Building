@@ -13,3 +13,4 @@
 # content/, site.config.js and _source/ stay local.
 !_site/
 !_site/**
+_kling/
